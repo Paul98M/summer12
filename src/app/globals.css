@@ -1,26 +1,40 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-institutional: #2F4F3E;
+  --color-accent: #EB820F;
+  --color-white: #FFFFFF;
+
+  --font-jakarta: var(--font-plus-jakarta), sans-serif;
+  --font-outfit: var(--font-outfit), sans-serif;
+  --font-cormorant: var(--font-cormorant), serif;
+  --font-mono: var(--font-geist-mono), monospace;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #FFFFFF;
+    --foreground: #2F4F3E;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    @apply font-jakarta antialiased;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Custom utilities */
+@layer utilities {
+  .clip-path-curve-bottom {
+    clip-path: ellipse(150% 100% at 50% 0%);
+  }
+  
+  .clip-path-curve-top {
+    clip-path: ellipse(150% 100% at 50% 100%);
+  }
+
+  .gsap-reveal {
+    visibility: hidden;
+  }
 }
