@@ -7,11 +7,11 @@ import { ArrowRight, ArrowLeft } from "lucide-react";
 const PROPERTIES = [
     {
         id: 1,
-        image: "/terreno1-1.jpg",
-        title: "Valle Escondido Residencial",
-        location: "Zona Norte, Mérida",
-        type: "Lote de Inversión Premium",
-        price: "$1,250,000 MXN",
+        image: "/terreno1-1.jpg", // Using existing image for now, user mentioned 'terreno 200m'
+        title: "Terreno Sector Las Orquideas",
+        location: "Gualaquiza",
+        type: "200 m² (10×20) - Listo para construir",
+        price: "$32,000",
         url: "#proyecto-1"
     },
     {

@@ -10,11 +10,11 @@ const CATEGORIES = ["Todos", "Casas", "Departamentos", "Terrenos"];
 const PROPERTIES = [
     {
         id: 1,
-        title: "Valle Escondido Residencial",
+        title: "Terreno Sector Las Orquídeas",
         category: "Terrenos",
-        location: "Zona Norte, Mérida",
-        price: "$1,250,000",
-        features: "450 m² • Inversión Premium",
+        location: "Gualaquiza",
+        price: "$32,000",
+        features: "200 m² (10×20) • Servicios Básicos",
         image: "/terreno1-1.jpg",
     },
     {
