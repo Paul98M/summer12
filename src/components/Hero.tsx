@@ -244,7 +244,7 @@ export default function Hero() {
                 </div>
 
                 {/* Custom Controls with Progress Bars - fixed at bottom-right corner inside the image */}
-                <div className="absolute bottom-28 md:bottom-20 right-6 md:right-12 flex flex-col items-end gap-4 z-30">
+                <div className="absolute bottom-36 md:bottom-28 right-6 md:right-12 flex flex-col items-end gap-4 z-30">
                     <div className="flex gap-2">
                         <button
                             onClick={prevSlide}
