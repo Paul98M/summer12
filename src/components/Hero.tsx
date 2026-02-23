@@ -17,10 +17,10 @@ const PROPERTIES = [
     {
         id: 2,
         image: "/terreno1-2.jpg",
-        title: "Casa Ámbar Contemporánea",
-        location: "Cholul, Mérida",
-        type: "Residencia Entregable",
-        price: "$4,850,000 MXN",
+        title: "Casa Barrio Arturo Ávila",
+        location: "Gualaquiza",
+        type: "Casa • 200 m² • Excelente Ubicación",
+        price: "$47,000",
         url: "#proyecto-2"
     },
     {

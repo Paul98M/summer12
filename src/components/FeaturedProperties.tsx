@@ -19,11 +19,11 @@ const PROPERTIES = [
     },
     {
         id: 2,
-        title: "Casa Ámbar Contemporánea",
+        title: "Casa Barrio Arturo Ávila",
         category: "Casas",
-        location: "Cholul, Mérida",
-        price: "$4,850,000",
-        features: "320 m² • 3 Habs • 4 Baños",
+        location: "Gualaquiza",
+        price: "$47,000",
+        features: "200 m² • Documentación en regla",
         image: "/terreno1-2.jpg",
     },
     {
