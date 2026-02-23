@@ -7,7 +7,7 @@ import { ArrowRight, ArrowLeft } from "lucide-react";
 const PROPERTIES = [
     {
         id: 1,
-        image: "/terreno1-1.jpg", // Using existing image for now, user mentioned 'terreno 200m'
+        image: "/terreno200m.png", // Imágen real proporcionada por el usuario
         title: "Terreno Sector Las Orquideas",
         location: "Gualaquiza",
         type: "200 m² (10×20) - Listo para construir",

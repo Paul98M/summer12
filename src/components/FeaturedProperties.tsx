@@ -15,7 +15,7 @@ const PROPERTIES = [
         location: "Gualaquiza",
         price: "$32,000",
         features: "200 m² (10×20) • Servicios Básicos",
-        image: "/terreno1-1.jpg",
+        image: "/terreno200m.png",
     },
     {
         id: 2,
