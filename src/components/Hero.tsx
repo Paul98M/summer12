@@ -183,7 +183,7 @@ export default function Hero() {
     return (
         <section
             ref={container}
-            className="relative h-screen min-h-[800px] w-full bg-[#2F4F3E] overflow-hidden"
+            className="relative h-screen min-h-[800px] w-full bg-[#2F4F3E]"
         >
             {/* Background Images */}
             <div className="absolute inset-0 w-full h-full clip-path-curve-bottom pointer-events-none pb-20">
@@ -243,18 +243,18 @@ export default function Hero() {
                     </div>
                 </div>
 
-                {/* Custom Controls with Progress Bars - MOVED OUTSIDE THE MAIN IMAGE BOUNDS */}
-                <div className="absolute -bottom-16 md:-bottom-24 right-6 md:right-12 flex flex-col items-end gap-4 z-30 pointer-events-auto">
+                {/* Custom Controls with Progress Bars - fixed at bottom-right corner inside the image */}
+                <div className="absolute bottom-28 md:bottom-20 right-6 md:right-12 flex flex-col items-end gap-4 z-30">
                     <div className="flex gap-2">
                         <button
                             onClick={prevSlide}
-                            className="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 hover:border-white/50 transition-all font-light group shadow-md bg-black/40 text-white"
+                            className="w-12 h-12 rounded-full border border-white/30 flex items-center justify-center hover:bg-white/20 hover:border-white/70 transition-all font-light group backdrop-blur-sm shadow-md text-white"
                         >
                             <ArrowLeft className="w-5 h-5 group-hover:-translate-x-1 transition-transform" />
                         </button>
                         <button
                             onClick={nextSlide}
-                            className="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 hover:border-white/50 transition-all font-light group shadow-md bg-black/40 text-white"
+                            className="w-12 h-12 rounded-full border border-white/30 flex items-center justify-center hover:bg-white/20 hover:border-white/70 transition-all font-light group backdrop-blur-sm shadow-md text-white"
                         >
                             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                         </button>
