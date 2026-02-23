@@ -28,21 +28,21 @@ const PROPERTIES = [
     },
     {
         id: 3,
-        title: "Vista Park Exclusivo",
-        category: "Departamentos",
-        location: "Santiago de Surco",
-        price: "$3,200,000",
-        features: "110 m² • 2 Habs • 2 Baños",
-        image: "https://images.unsplash.com/photo-1598928506312-3bfa7568f568?q=80&w=800&auto=format&fit=crop",
+        title: "Terreno Sector Sevilla",
+        category: "Terrenos",
+        location: "Gualaquiza",
+        price: "$79,000",
+        features: "2210.50 m² • Cerca del aeropuerto",
+        image: "/terreno21000.jpg",
     },
     {
         id: 4,
-        title: "Lotes Oasis de la Ceiba",
+        title: "Terreno Sector Sevilla - 849m²",
         category: "Terrenos",
-        location: "Conkal, Mérida",
-        price: "$850,000",
-        features: "300 m² • Área Verde",
-        image: "https://images.unsplash.com/photo-1470115636492-6d2b56f9146d?q=80&w=800&auto=format&fit=crop",
+        location: "Gualaquiza",
+        price: "$60,000",
+        features: "849 m² • Excelente entorno natural",
+        image: "/terrenochocos.png",
     }
 ];
 

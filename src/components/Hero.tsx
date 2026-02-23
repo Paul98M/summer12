@@ -25,20 +25,20 @@ const PROPERTIES = [
     },
     {
         id: 3,
-        image: "/terreno1-3.png",
-        title: "Vista Park Exclusivo",
-        location: "Santiago de Surco",
-        type: "Desarrollo Vertical",
-        price: "$3,200,000 MXN",
+        image: "/terreno21000.jpg",
+        title: "Terreno Sector Sevilla",
+        location: "Gualaquiza",
+        type: "2210.50 m² • Cerca del aeropuerto",
+        price: "$79,000",
         url: "#proyecto-3"
     },
     {
         id: 4,
-        image: "/terreno1-4.png",
-        title: "Oasis de la Ceiba",
-        location: "Conkal, Mérida",
-        type: "Terreno Patrimonial",
-        price: "$850,000 MXN",
+        image: "/terrenochocos.png",
+        title: "Terreno Sector Sevilla - 849m²",
+        location: "Gualaquiza",
+        type: "849 m² • Agua y Energía Eléctrica",
+        price: "$60,000",
         url: "#proyecto-4"
     }
 ];
@@ -243,25 +243,25 @@ export default function Hero() {
                     </div>
                 </div>
 
-                {/* Custom Controls with Progress Bars */}
-                <div className="absolute bottom-12 right-6 md:right-12 flex flex-col items-end gap-6">
+                {/* Custom Controls with Progress Bars - MOVED OUTSIDE THE MAIN IMAGE BOUNDS */}
+                <div className="absolute -bottom-16 md:-bottom-24 right-6 md:right-12 flex flex-col items-end gap-4 z-30 pointer-events-auto">
                     <div className="flex gap-2">
                         <button
                             onClick={prevSlide}
-                            className="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 hover:border-white/50 transition-all font-light group backdrop-blur-sm shadow-md"
+                            className="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 hover:border-white/50 transition-all font-light group shadow-md bg-black/40 text-white"
                         >
-                            <ArrowLeft className="text-white w-5 h-5 group-hover:-translate-x-1 transition-transform" />
+                            <ArrowLeft className="w-5 h-5 group-hover:-translate-x-1 transition-transform" />
                         </button>
                         <button
                             onClick={nextSlide}
-                            className="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 hover:border-white/50 transition-all font-light group backdrop-blur-sm shadow-md text-white"
+                            className="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 hover:border-white/50 transition-all font-light group shadow-md bg-black/40 text-white"
                         >
                             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                         </button>
                     </div>
 
                     {/* Progress Bar Indicators */}
-                    <div className="flex gap-2 mt-2">
+                    <div className="flex gap-2">
                         {PROPERTIES.map((_, idx) => (
                             <button
                                 key={idx}
