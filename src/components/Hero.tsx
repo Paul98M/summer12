@@ -199,8 +199,9 @@ export default function Hero() {
                         />
                     ))}
 
-                    {/* Minimal darkened overlay to guarantee text legibility without making it look completely black */}
-                    <div className="absolute inset-x-0 bottom-0 h-[60%] bg-gradient-to-t from-black/80 via-black/40 to-transparent z-10 pointer-events-none" />
+                    {/* Dark gradient overlay for text legibility: Bottom and Left */}
+                    <div className="absolute inset-x-0 bottom-0 h-[60%] bg-gradient-to-t from-black/80 via-black/30 to-transparent z-10 pointer-events-none" />
+                    <div className="absolute inset-y-0 left-0 w-[80%] md:w-[60%] bg-gradient-to-r from-black/80 via-black/40 to-transparent z-10 pointer-events-none" />
                 </div>
             </div>
 
