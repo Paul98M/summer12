@@ -19,16 +19,13 @@ export default function Header() {
     return (
         <header
             className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled
-                    ? "bg-white/80 backdrop-blur-lg shadow-[0_4px_30px_rgba(0,0,0,0.05)] py-4"
-                    : "bg-white py-6"
+                ? "bg-white/80 backdrop-blur-lg shadow-[0_4px_30px_rgba(0,0,0,0.05)] py-4"
+                : "bg-white py-6"
                 }`}
         >
             <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
-                <Link href="/" className="flex items-center gap-2 group">
-                    <Leaf className="w-8 h-8 text-[#2F4F3E] transition-transform duration-500 group-hover:scale-110" />
-                    <span className="font-outfit font-bold text-2xl tracking-tight text-[#2F4F3E] group-hover:text-[#EB820F] transition-colors duration-500">
-                        Summer
-                    </span>
+                <Link href="/" className="flex items-center group">
+                    <img src="/logo.png" alt="Summer Inversiones Logo" className="h-10 md:h-12 object-contain transition-transform duration-500 group-hover:scale-110" />
                 </Link>
                 <nav className="hidden md:flex gap-10 items-center font-jakarta font-medium text-sm text-[#2F4F3E]/80">
                     <Link href="#proyectos" className="hover:text-[#EB820F] transition-colors duration-300">Proyectos</Link>

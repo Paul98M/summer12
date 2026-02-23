@@ -9,11 +9,8 @@ export default function Footer() {
 
                     {/* Brand */}
                     <div className="lg:pr-8">
-                        <Link href="/" className="flex items-center gap-2 mb-6 cursor-pointer">
-                            <Leaf className="w-8 h-8 text-[#2F4F3E]" />
-                            <span className="font-outfit font-bold text-2xl tracking-tight text-[#2F4F3E]">
-                                Summer
-                            </span>
+                        <Link href="/" className="flex items-center mb-6 cursor-pointer">
+                            <img src="/logo.png" alt="Summer Inversiones Logo" className="h-12 object-contain" />
                         </Link>
                         <p className="font-jakarta text-[#2F4F3E]/60 text-sm leading-relaxed mb-8">
                             Inmobiliaria orgánica de alta gama. Seleccionamos el futuro y construimos el patrimonio vivo de tu familia.
