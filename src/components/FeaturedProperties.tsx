@@ -80,7 +80,7 @@ export default function FeaturedProperties() {
     }, [activeCategory]);
 
     return (
-        <section ref={container} className="py-32 bg-white relative" id="proyectos">
+        <section ref={container} className="pt-16 pb-32 bg-white relative" id="proyectos">
             <div className="container mx-auto px-6 md:px-12">
 
                 {/* Minimalist Header */}

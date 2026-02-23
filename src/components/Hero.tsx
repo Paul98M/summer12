@@ -183,10 +183,10 @@ export default function Hero() {
     return (
         <section
             ref={container}
-            className="relative h-screen min-h-[800px] w-full bg-[#2F4F3E]"
+            className="relative h-screen min-h-[600px] w-full bg-[#2F4F3E] overflow-hidden"
         >
             {/* Background Images */}
-            <div className="absolute inset-0 w-full h-full clip-path-curve-bottom pointer-events-none pb-20">
+            <div className="absolute inset-0 w-full h-full pointer-events-none">
                 <div className="relative w-full h-full bg-black">
                     {PROPERTIES.map((prop, idx) => (
                         <img
@@ -205,8 +205,8 @@ export default function Hero() {
                 </div>
             </div>
 
-            {/* Content Area - Refined Typography with Smaller, More Legible Text */}
-            <div className="relative z-20 container mx-auto px-6 md:px-12 h-full flex flex-col justify-end pb-40 md:pb-32 pt-24">
+            {/* Content Area */}
+            <div className="relative z-20 container mx-auto px-6 md:px-12 h-full flex flex-col justify-end pb-20 md:pb-14 pt-24">
                 <div ref={contentRef} className="max-w-2xl text-white">
                     <div className="flex items-center gap-3 mb-4">
                         <span className="w-8 h-[1px] bg-[#EB820F]"></span>
@@ -244,7 +244,7 @@ export default function Hero() {
                 </div>
 
                 {/* Custom Controls with Progress Bars - fixed at bottom-right corner inside the image */}
-                <div className="absolute bottom-36 md:bottom-28 right-6 md:right-12 flex flex-col items-end gap-4 z-30">
+                <div className="absolute bottom-20 md:bottom-14 right-6 md:right-12 flex flex-col items-end gap-4 z-30">
                     <div className="flex gap-2">
                         <button
                             onClick={prevSlide}
