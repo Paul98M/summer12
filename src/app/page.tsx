@@ -5,6 +5,7 @@ import FeaturedProperties from "@/components/FeaturedProperties";
 import InvestmentDashboard from "@/components/InvestmentDashboard";
 import BlogSection from "@/components/BlogSection";
 import Testimonials from "@/components/Testimonials";
+import SocialMedia from "@/components/SocialMedia";
 import FinalCTA from "@/components/FinalCTA";
 import Footer from "@/components/Footer";
 
@@ -18,6 +19,7 @@ export default function Home() {
       <InvestmentDashboard />
       <BlogSection />
       <Testimonials />
+      <SocialMedia />
       <FinalCTA />
       <Footer />
     </main>
