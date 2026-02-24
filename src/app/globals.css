@@ -14,7 +14,7 @@
 @layer base {
   :root {
     --background: #FFFFFF;
-    --foreground: #2F4F3E;
+    --foreground: #1A1A1A;
   }
 
   body {

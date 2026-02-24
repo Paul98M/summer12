@@ -41,7 +41,7 @@ export default function Header() {
                 </Link>
 
                 {/* Desktop Menu */}
-                <nav className="hidden lg:flex items-center gap-7 desktop-nav font-jakarta font-medium text-[13px] tracking-wide uppercase text-[#2F4F3E]">
+                <nav className="hidden lg:flex items-center gap-7 desktop-nav font-jakarta font-medium text-[13px] tracking-wide uppercase text-[#1A1A1A]">
                     {navLinks.map((link) => (
                         <Link
                             key={link.name}
@@ -64,7 +64,7 @@ export default function Header() {
                     </button>
 
                     <button
-                        className="lg:hidden p-2 rounded-full transition-colors text-[#2F4F3E]"
+                        className="lg:hidden p-2 rounded-full transition-colors text-[#1A1A1A]"
                         onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
                         aria-label="Toggle Menu"
                     >
@@ -82,7 +82,7 @@ export default function Header() {
                             key={link.name}
                             href={link.href}
                             onClick={() => setMobileMenuOpen(false)}
-                            className="font-outfit text-xl font-medium text-[#2F4F3E] p-3 hover:text-[#EB820F] transition-colors border-b border-gray-100 last:border-0"
+                            className="font-outfit text-xl font-medium text-[#1A1A1A] p-3 hover:text-[#EB820F] transition-colors border-b border-gray-100 last:border-0"
                         >
                             {link.name}
                         </Link>

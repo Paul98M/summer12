@@ -67,17 +67,17 @@ export default function BlogSection() {
                         <span className="font-outfit text-xs font-semibold tracking-[0.25em] uppercase text-[#EB820F] mb-3 block">
                             Blog & Perspectivas
                         </span>
-                        <h2 className="font-cormorant text-3xl sm:text-4xl md:text-5xl font-bold text-[#2F4F3E] leading-tight">
+                        <h2 className="font-cormorant text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A1A1A] leading-tight">
                             Inteligencia{" "}
                             <span className="italic text-[#EB820F]">Inmobiliaria</span>
                         </h2>
-                        <p className="font-jakarta text-[#2F4F3E]/60 mt-3 max-w-md">
+                        <p className="font-jakarta text-[#1A1A1A]/60 mt-3 max-w-md">
                             Artículos, guías y análisis de mercado para que tomes las mejores decisiones.
                         </p>
                     </div>
                     <a
                         href="#"
-                        className="group flex items-center gap-2 font-outfit font-semibold text-sm text-[#2F4F3E] hover:text-[#EB820F] transition-colors whitespace-nowrap border-b border-[#2F4F3E]/20 hover:border-[#EB820F] pb-1 self-end"
+                        className="group flex items-center gap-2 font-outfit font-semibold text-sm text-[#1A1A1A] hover:text-[#EB820F] transition-colors whitespace-nowrap border-b border-[#2F4F3E]/20 hover:border-[#EB820F] pb-1 self-end"
                     >
                         Ver todos los artículos
                         <MoveRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -121,15 +121,15 @@ export default function BlogSection() {
 
                                 {/* ── Contenido debajo ── */}
                                 <div className="p-5">
-                                    <p className="font-jakarta text-[#2F4F3E]/60 text-sm leading-relaxed mb-5 line-clamp-2">
+                                    <p className="font-jakarta text-[#1A1A1A]/60 text-sm leading-relaxed mb-5 line-clamp-2">
                                         {post.excerpt}
                                     </p>
 
                                     <div className="flex items-center justify-between border-t border-[#2F4F3E]/8 pt-4">
-                                        <span className="font-jakarta text-xs text-[#2F4F3E]/50">
+                                        <span className="font-jakarta text-xs text-[#1A1A1A]/50">
                                             {post.date}
                                         </span>
-                                        <div className="flex items-center gap-1 text-[#2F4F3E]/40">
+                                        <div className="flex items-center gap-1 text-[#1A1A1A]/40">
                                             <Clock className="w-3.5 h-3.5" />
                                             <span className="font-jakarta text-xs">{post.readingTime}</span>
                                         </div>

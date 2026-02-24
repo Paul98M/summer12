@@ -104,11 +104,11 @@ export default function FeaturedProperties() {
                         <span className="font-outfit text-xs font-semibold tracking-[0.25em] uppercase text-[#EB820F] mb-3 block">
                             Portafolio
                         </span>
-                        <h2 className="font-cormorant text-3xl sm:text-4xl md:text-5xl font-bold text-[#2F4F3E] leading-tight">
+                        <h2 className="font-cormorant text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A1A1A] leading-tight">
                             Propiedades{" "}
                             <span className="italic text-[#EB820F]">Destacadas</span>
                         </h2>
-                        <p className="font-jakarta text-[#2F4F3E]/60 mt-3 max-w-md">
+                        <p className="font-jakarta text-[#1A1A1A]/60 mt-3 max-w-md">
                             Selección curada de terrenos y casas con plusvalía garantizada en Gualaquiza.
                         </p>
                     </div>
@@ -121,7 +121,7 @@ export default function FeaturedProperties() {
                                 onClick={() => setActiveCategory(cat)}
                                 className={`px-5 py-2 rounded-full font-jakarta text-sm font-medium transition-all duration-300 border ${activeCategory === cat
                                     ? "bg-[#2F4F3E] text-white border-[#2F4F3E] shadow-lg shadow-[#2F4F3E]/20"
-                                    : "bg-white text-[#2F4F3E]/70 border-[#2F4F3E]/15 hover:border-[#2F4F3E]/40"
+                                    : "bg-white text-[#1A1A1A]/70 border-[#2F4F3E]/15 hover:border-[#2F4F3E]/40"
                                     }`}
                             >
                                 {cat}
@@ -154,7 +154,7 @@ export default function FeaturedProperties() {
                                     <span className="bg-[#EB820F] text-white text-xs font-outfit font-semibold px-3 py-1 rounded-full shadow">
                                         {prop.type}
                                     </span>
-                                    <span className="bg-white/90 backdrop-blur-sm text-[#2F4F3E] text-xs font-outfit font-semibold px-3 py-1 rounded-full shadow">
+                                    <span className="bg-white/90 backdrop-blur-sm text-[#1A1A1A] text-xs font-outfit font-semibold px-3 py-1 rounded-full shadow">
                                         {prop.category}
                                     </span>
                                 </div>
@@ -176,15 +176,15 @@ export default function FeaturedProperties() {
                                     <Heart
                                         className={`w-4 h-4 transition-colors duration-200 ${liked.includes(prop.id)
                                             ? "fill-[#EB820F] text-[#EB820F]"
-                                            : "text-[#2F4F3E]/60"
+                                            : "text-[#1A1A1A]/60"
                                             }`}
                                     />
                                 </button>
 
                                 {/* Area chip bottom */}
                                 <div className="absolute bottom-4 right-4 flex items-center gap-1.5 bg-white/90 backdrop-blur-sm rounded-full px-3 py-1 shadow">
-                                    <Maximize2 className="w-3.5 h-3.5 text-[#2F4F3E]" />
-                                    <span className="text-xs font-jakarta font-semibold text-[#2F4F3E]">
+                                    <Maximize2 className="w-3.5 h-3.5 text-[#1A1A1A]" />
+                                    <span className="text-xs font-jakarta font-semibold text-[#1A1A1A]">
                                         {prop.area}
                                     </span>
                                 </div>
@@ -198,19 +198,19 @@ export default function FeaturedProperties() {
                                 </p>
 
                                 {/* Título */}
-                                <h3 className="font-cormorant text-xl font-bold text-[#2F4F3E] mb-2 group-hover:text-[#EB820F] transition-colors leading-tight">
+                                <h3 className="font-cormorant text-xl font-bold text-[#1A1A1A] mb-2 group-hover:text-[#EB820F] transition-colors leading-tight">
                                     {prop.title}
                                 </h3>
 
                                 {/* Ubicación */}
-                                <div className="flex items-center gap-1.5 text-[#2F4F3E]/50 text-sm font-jakarta mb-4">
+                                <div className="flex items-center gap-1.5 text-[#1A1A1A]/50 text-sm font-jakarta mb-4">
                                     <MapPin className="w-3.5 h-3.5 flex-shrink-0" />
                                     <span>{prop.location}</span>
                                 </div>
 
                                 {/* Divider */}
                                 <div className="border-t border-[#2F4F3E]/8 pt-4">
-                                    <p className="font-jakarta text-[#2F4F3E]/55 text-sm leading-relaxed">
+                                    <p className="font-jakarta text-[#1A1A1A]/55 text-sm leading-relaxed">
                                         {prop.features}
                                     </p>
                                 </div>
@@ -221,7 +221,7 @@ export default function FeaturedProperties() {
 
                 {/* Ver todas */}
                 <div className="mt-14 flex justify-center">
-                    <button className="flex items-center gap-3 px-8 py-3.5 rounded-full border-2 border-[#2F4F3E]/20 text-[#2F4F3E] font-outfit font-semibold text-sm hover:bg-[#2F4F3E] hover:text-white hover:border-[#2F4F3E] transition-all duration-300">
+                    <button className="flex items-center gap-3 px-8 py-3.5 rounded-full border-2 border-[#2F4F3E]/20 text-[#1A1A1A] font-outfit font-semibold text-sm hover:bg-[#2F4F3E] hover:text-white hover:border-[#2F4F3E] transition-all duration-300">
                         Ver todas las propiedades
                         <span className="w-6 h-6 rounded-full bg-[#EB820F]/15 flex items-center justify-center">
                             <svg className="w-3 h-3 text-[#EB820F]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>

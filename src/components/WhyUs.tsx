@@ -60,13 +60,13 @@ export default function WhyUs() {
                         <h4 className="why-text text-[#EB820F] font-jakarta font-semibold tracking-wider uppercase text-sm mb-6">
                             Por Qué Summer Inversiones
                         </h4>
-                        <h2 className="why-text font-outfit font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-[#2F4F3E] leading-[1.1] mb-6 sm:mb-8">
+                        <h2 className="why-text font-outfit font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-[#1A1A1A] leading-[1.1] mb-6 sm:mb-8">
                             No solo vendemos propiedades. <br />
-                            <span className="font-cormorant italic font-medium text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-[#2F4F3E]/80">
+                            <span className="font-cormorant italic font-medium text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-[#1A1A1A]/80">
                                 Construimos patrimonio sólido.
                             </span>
                         </h2>
-                        <p className="why-text font-jakarta text-[#2F4F3E]/70 text-base sm:text-lg leading-relaxed mb-8 sm:mb-10">
+                        <p className="why-text font-jakarta text-[#1A1A1A]/70 text-base sm:text-lg leading-relaxed mb-8 sm:mb-10">
                             Transformamos la visión de inversión tradicional en un instrumento digital y físico de alta plusvalía. Seleccionamos cuidadosamente desarrollos excepcionales en zonas de alto crecimiento para asegurar el futuro de tu familia.
                         </p>
 
