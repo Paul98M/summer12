@@ -72,14 +72,6 @@ export default function InvestmentDashboard() {
             <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1501183638710-841dd1904471?q=80&w=2000&auto=format&fit=crop')] opacity-5 mix-blend-overlay pointer-events-none" />
 
             <div className="container mx-auto px-6 md:px-12 relative z-10 pb-16">
-                <div className="text-center max-w-3xl mx-auto mb-16">
-                    <h2 className="font-outfit font-bold text-4xl md:text-5xl mb-6">
-                        Inteligencia <span className="font-cormorant italic text-[#EB820F] font-medium">Financiera</span>
-                    </h2>
-                    <p className="font-jakarta text-white/70 text-lg">
-                        Monitorea el crecimiento de tu inversión con métricas reales y proyecciones de alta precisión basadas en el comportamiento del mercado premium.
-                    </p>
-                </div>
 
                 <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
                     {/* Card 1: Valorización */}

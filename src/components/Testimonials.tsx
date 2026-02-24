@@ -5,13 +5,6 @@ import { Quote } from "lucide-react";
 
 const TESTIMONIALS = [
     {
-        id: 1,
-        name: "Alejandro Garza",
-        role: "Inversionista Inmobiliario",
-        quote: "La precisión y transparencia de Summer Inversiones superó mis expectativas. Su enfoque analítico para demostrar la plusvalía de sus terrenos me dio la confianza para diversificar mi portafolio con ellos.",
-        image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=256&auto=format&fit=crop"
-    },
-    {
         id: 2,
         name: "Sofía Medina",
         role: "Directora de Finanzas",
@@ -40,8 +33,8 @@ export default function Testimonials() {
                         <div
                             key={t.id}
                             className={`absolute top-0 left-0 w-full transition-all duration-700 ease-in-out ${i === activeIndex
-                                    ? "opacity-100 translate-x-0 scale-100 relative z-10"
-                                    : "opacity-0 absolute scale-95 pointer-events-none"
+                                ? "opacity-100 translate-x-0 scale-100 relative z-10"
+                                : "opacity-0 absolute scale-95 pointer-events-none"
                                 }`}
                         >
                             <p className="font-cormorant italic text-3xl md:text-5xl text-[#2F4F3E] leading-relaxed mb-12">

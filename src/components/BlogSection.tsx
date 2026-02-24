@@ -3,27 +3,36 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { MoveRight } from "lucide-react";
+import { MoveRight, Clock } from "lucide-react";
 
 const BLOG_POSTS = [
     {
         id: 1,
-        category: "Investments",
+        category: "Guía de Inversión",
         title: "Por qué invertir en tierra es la decisión más inteligente en 2026",
-        excerpt: "Descubre los factores macroeconómicos que están impulsando la plusvalía en mercados emergentes de alta demanda.",
-        image: "https://images.unsplash.com/photo-1493491139845-016a4a04d69a?q=80&w=800&auto=format&fit=crop",
-        date: "Octubre 12, 2026",
-        readingTime: "5 min"
+        excerpt: "Los factores macroeconómicos que están impulsando la plusvalía en mercados emergentes.",
+        image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=900&auto=format&fit=crop",
+        date: "12 Oct 2026",
+        readingTime: "5 min",
     },
     {
         id: 2,
-        category: "Architecture",
-        title: "Arquitectura orgánica: Cuando el lujo se funde con la naturaleza",
-        excerpt: "El diseño biofílico no es solo una tendencia, es un requisito indispensable para propiedades de alta gama orientadas al bienestar.",
-        image: "https://images.unsplash.com/photo-1598928506312-3bfa7568f568?q=80&w=800&auto=format&fit=crop",
-        date: "Octubre 24, 2026",
-        readingTime: "8 min"
-    }
+        category: "Mercado Inmobiliario",
+        title: "Cómo la naturaleza y el diseño elevan el valor de una propiedad",
+        excerpt: "El diseño biofílico no es solo una tendencia: es un requisito para propiedades de alto valor.",
+        image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=900&auto=format&fit=crop",
+        date: "24 Oct 2026",
+        readingTime: "8 min",
+    },
+    {
+        id: 3,
+        category: "Patrimonio",
+        title: "Terrenos en Gualaquiza: la oportunidad que pocos conocen",
+        excerpt: "Una ciudad en expansión, infraestructura creciente y precios todavía accesibles.",
+        image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=900&auto=format&fit=crop",
+        date: "3 Nov 2026",
+        readingTime: "6 min",
+    },
 ];
 
 export default function BlogSection() {
@@ -31,75 +40,106 @@ export default function BlogSection() {
 
     useEffect(() => {
         gsap.registerPlugin(ScrollTrigger);
-
         const ctx = gsap.context(() => {
-            gsap.from(".blog-card", {
-                y: 50,
-                opacity: 0,
-                duration: 1.2,
-                stagger: 0.2,
-                ease: "power2.out",
-                scrollTrigger: {
-                    trigger: container.current,
-                    start: "top 70%",
+            gsap.fromTo(
+                ".blog-card",
+                { y: 50, opacity: 0 },
+                {
+                    y: 0,
+                    opacity: 1,
+                    duration: 0.8,
+                    stagger: 0.15,
+                    ease: "power2.out",
+                    scrollTrigger: { trigger: container.current, start: "top 75%" },
                 }
-            });
+            );
         }, container);
-
         return () => ctx.revert();
     }, []);
 
     return (
-        <section ref={container} className="py-24 bg-white" id="blog">
-            <div className="container mx-auto px-6 md:px-12">
-                <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
-                    <div className="max-w-xl">
-                        <h4 className="text-[#EB820F] font-jakarta font-semibold tracking-wider uppercase text-sm mb-4">
-                            Intelligence Room
-                        </h4>
-                        <h2 className="font-outfit font-bold text-4xl md:text-5xl text-[#2F4F3E]">
-                            Perspectiva <span className="font-cormorant italic font-medium">Inmobiliaria</span>
+        <section ref={container} className="py-16 sm:py-20 lg:py-24 bg-white" id="blog">
+            <div className="container mx-auto px-5 sm:px-6 md:px-12">
+
+                {/* Header — mismo estilo que FeaturedProperties */}
+                <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
+                    <div>
+                        <span className="font-outfit text-xs font-semibold tracking-[0.25em] uppercase text-[#EB820F] mb-3 block">
+                            Blog & Perspectivas
+                        </span>
+                        <h2 className="font-cormorant text-3xl sm:text-4xl md:text-5xl font-bold text-[#2F4F3E] leading-tight">
+                            Inteligencia{" "}
+                            <span className="italic text-[#EB820F]">Inmobiliaria</span>
                         </h2>
+                        <p className="font-jakarta text-[#2F4F3E]/60 mt-3 max-w-md">
+                            Artículos, guías y análisis de mercado para que tomes las mejores decisiones.
+                        </p>
                     </div>
-                    <a href="#" className="group flex items-center gap-2 font-jakarta font-semibold text-[#2F4F3E] hover:text-[#EB820F] transition-colors border-b border-[#2F4F3E]/20 hover:border-[#EB820F] pb-1">
-                        Leer todos los artículos
+                    <a
+                        href="#"
+                        className="group flex items-center gap-2 font-outfit font-semibold text-sm text-[#2F4F3E] hover:text-[#EB820F] transition-colors whitespace-nowrap border-b border-[#2F4F3E]/20 hover:border-[#EB820F] pb-1 self-end"
+                    >
+                        Ver todos los artículos
                         <MoveRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                     </a>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-                    {BLOG_POSTS.map(post => (
-                        <article key={post.id} className="blog-card group cursor-pointer">
-                            <div className="relative h-[400px] rounded-[2rem] overflow-hidden mb-8">
-                                <img
-                                    src={post.image}
-                                    alt={post.title}
-                                    className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-[1.03]"
-                                />
-                                <div className="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors duration-500" />
-                                <div className="absolute top-6 left-6 bg-white/90 backdrop-blur px-4 py-1.5 rounded-full text-xs font-jakarta font-bold tracking-wider uppercase text-[#2F4F3E]">
-                                    {post.category}
+                {/* Grid 3 columnas — igual que FeaturedProperties */}
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                    {BLOG_POSTS.map((post) => (
+                        <article
+                            key={post.id}
+                            className="blog-card group cursor-pointer bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-500"
+                        >
+                            {/* ── Imagen con texto encima (estilo referencia) ── */}
+                            <a href="#" className="block">
+                                <div className="relative h-[220px] overflow-hidden">
+                                    {/* Foto */}
+                                    <img
+                                        src={post.image}
+                                        alt={post.title}
+                                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                                    />
+
+                                    {/* Overlay oscuro degradado — texto legible encima */}
+                                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/10" />
+
+                                    {/* Categoría */}
+                                    <div className="absolute top-4 left-4">
+                                        <span className="font-outfit text-[10px] font-bold tracking-[0.2em] uppercase text-[#EB820F]">
+                                            {post.category}
+                                        </span>
+                                    </div>
+
+                                    {/* Título sobre la imagen */}
+                                    <div className="absolute bottom-0 left-0 right-0 p-5">
+                                        <h3 className="font-cormorant text-xl font-bold text-white leading-tight line-clamp-3">
+                                            {post.title}
+                                        </h3>
+                                    </div>
                                 </div>
-                            </div>
 
-                            <div className="pr-4">
-                                <div className="flex items-center gap-4 text-[#2F4F3E]/50 font-mono text-sm mb-4">
-                                    <span>{post.date}</span>
-                                    <span className="w-1 h-1 rounded-full bg-[#EB820F]" />
-                                    <span>{post.readingTime} read</span>
+                                {/* ── Contenido debajo ── */}
+                                <div className="p-5">
+                                    <p className="font-jakarta text-[#2F4F3E]/60 text-sm leading-relaxed mb-5 line-clamp-2">
+                                        {post.excerpt}
+                                    </p>
+
+                                    <div className="flex items-center justify-between border-t border-[#2F4F3E]/8 pt-4">
+                                        <span className="font-jakarta text-xs text-[#2F4F3E]/50">
+                                            {post.date}
+                                        </span>
+                                        <div className="flex items-center gap-1 text-[#2F4F3E]/40">
+                                            <Clock className="w-3.5 h-3.5" />
+                                            <span className="font-jakarta text-xs">{post.readingTime}</span>
+                                        </div>
+                                    </div>
                                 </div>
-
-                                <h3 className="font-outfit font-bold text-2xl lg:text-3xl text-[#2F4F3E] mb-4 group-hover:text-[#EB820F] transition-colors duration-300 leading-tight">
-                                    {post.title}
-                                </h3>
-
-                                <p className="font-jakarta text-[#2F4F3E]/70 text-lg leading-relaxed mb-6 line-clamp-2">
-                                    {post.excerpt}
-                                </p>
-                            </div>
+                            </a>
                         </article>
                     ))}
                 </div>
+
             </div>
         </section>
     );

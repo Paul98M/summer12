@@ -3,9 +3,9 @@ import { Leaf, Instagram, Linkedin, Twitter } from "lucide-react";
 
 export default function Footer() {
     return (
-        <footer className="bg-white pt-24 pb-12 text-[#2F4F3E]">
-            <div className="container mx-auto px-6 md:px-12">
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-20">
+        <footer className="bg-white pt-16 sm:pt-20 lg:pt-24 pb-8 sm:pb-12 text-[#2F4F3E]">
+            <div className="container mx-auto px-5 sm:px-6 md:px-12">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 sm:gap-12 lg:gap-8 mb-12 sm:mb-20">
 
                     {/* Brand */}
                     <div className="lg:pr-8">

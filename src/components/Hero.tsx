@@ -183,7 +183,7 @@ export default function Hero() {
     return (
         <section
             ref={container}
-            className="relative h-screen min-h-[600px] w-full bg-[#2F4F3E] overflow-hidden"
+            className="relative h-screen min-h-[600px] max-h-[900px] md:max-h-none w-full bg-[#2F4F3E] overflow-hidden"
         >
             {/* Background Images */}
             <div className="absolute inset-0 w-full h-full pointer-events-none">
@@ -206,7 +206,7 @@ export default function Hero() {
             </div>
 
             {/* Content Area */}
-            <div className="relative z-20 container mx-auto px-6 md:px-12 h-full flex flex-col justify-end pb-20 md:pb-14 pt-24">
+            <div className="relative z-20 container mx-auto px-5 sm:px-6 md:px-12 h-full flex flex-col justify-end pb-28 sm:pb-24 md:pb-14 pt-24">
                 <div ref={contentRef} className="max-w-2xl text-white">
                     <div className="flex items-center gap-3 mb-4">
                         <span className="w-8 h-[1px] bg-[#EB820F]"></span>
@@ -217,25 +217,25 @@ export default function Hero() {
 
                     <h1 className="flex flex-col gap-1 relative">
                         {/* Scaled down text for a more elegant and readable presentation */}
-                        <span className="font-outfit font-bold text-4xl md:text-5xl lg:text-6xl leading-tight text-white drop-shadow-lg">
+                        <span className="font-outfit font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-tight text-white drop-shadow-lg">
                             {currentProp.title}
                         </span>
 
                         <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 mt-2">
-                            <span className="font-cormorant italic text-2xl md:text-3xl lg:text-4xl text-white/90 drop-shadow-md">
+                            <span className="font-cormorant italic text-xl sm:text-2xl md:text-3xl lg:text-4xl text-white/90 drop-shadow-md">
                                 {currentProp.location}
                             </span>
                             <span className="hidden sm:block h-6 w-[1px] bg-white/40"></span>
-                            <span className="font-outfit text-xl md:text-2xl font-semibold text-[#EB820F] drop-shadow-md">
+                            <span className="font-outfit text-lg sm:text-xl md:text-2xl font-semibold text-[#EB820F] drop-shadow-md">
                                 {currentProp.price}
                             </span>
                         </div>
                     </h1>
 
-                    <div className="mt-8 flex flex-col sm:flex-row gap-4">
+                    <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row gap-4">
                         <a
                             href={currentProp.url}
-                            className="inline-flex items-center justify-center gap-2 bg-[#EB820F] text-white px-8 py-3.5 rounded-full font-jakarta font-semibold text-sm hover:scale-105 hover:bg-[#c96c0b] transition-all duration-300 shadow-lg"
+                            className="inline-flex items-center justify-center gap-2 bg-[#EB820F] text-white px-8 py-3.5 rounded-full font-jakarta font-semibold text-sm hover:scale-105 hover:bg-[#c96c0b] transition-all duration-300 shadow-lg w-full sm:w-auto"
                         >
                             Ver Detalles
                             <ArrowRight className="w-4 h-4" />
@@ -244,19 +244,19 @@ export default function Hero() {
                 </div>
 
                 {/* Custom Controls with Progress Bars - fixed at bottom-right corner inside the image */}
-                <div className="absolute bottom-20 md:bottom-14 right-6 md:right-12 flex flex-col items-end gap-4 z-30">
+                <div className="absolute bottom-5 sm:bottom-20 md:bottom-14 right-5 sm:right-6 md:right-12 flex flex-col items-end gap-3 sm:gap-4 z-30">
                     <div className="flex gap-2">
                         <button
                             onClick={prevSlide}
-                            className="w-12 h-12 rounded-full border border-white/30 flex items-center justify-center hover:bg-white/20 hover:border-white/70 transition-all font-light group backdrop-blur-sm shadow-md text-white"
+                            className="w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/30 flex items-center justify-center hover:bg-white/20 hover:border-white/70 transition-all font-light group backdrop-blur-sm shadow-md text-white"
                         >
-                            <ArrowLeft className="w-5 h-5 group-hover:-translate-x-1 transition-transform" />
+                            <ArrowLeft className="w-4 h-4 sm:w-5 sm:h-5 group-hover:-translate-x-1 transition-transform" />
                         </button>
                         <button
                             onClick={nextSlide}
-                            className="w-12 h-12 rounded-full border border-white/30 flex items-center justify-center hover:bg-white/20 hover:border-white/70 transition-all font-light group backdrop-blur-sm shadow-md text-white"
+                            className="w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/30 flex items-center justify-center hover:bg-white/20 hover:border-white/70 transition-all font-light group backdrop-blur-sm shadow-md text-white"
                         >
-                            <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                            <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 group-hover:translate-x-1 transition-transform" />
                         </button>
                     </div>
 
@@ -269,7 +269,7 @@ export default function Hero() {
                                     if (idx > currentIndex) changeSlide(idx, false, 1);
                                     else if (idx < currentIndex) changeSlide(idx, false, -1);
                                 }}
-                                className="h-1.5 w-12 bg-white/30 rounded-full overflow-hidden relative cursor-pointer"
+                                className="h-1.5 w-8 sm:w-12 bg-white/30 rounded-full overflow-hidden relative cursor-pointer"
                                 aria-label={`Go to slide ${idx + 1}`}
                             >
                                 <div

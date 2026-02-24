@@ -148,7 +148,7 @@ function TikTokCard({
             className={[
                 "snap-center shrink-0 cursor-pointer relative block",
                 "rounded-2xl overflow-hidden",
-                "w-72 h-[510px] md:w-80 md:h-[570px]",
+                "w-64 h-[450px] sm:w-72 sm:h-[510px] md:w-80 md:h-[570px]",
                 "bg-black",
                 "shadow-2xl",
             ].join(" ")}
@@ -238,16 +238,16 @@ export default function SocialMedia() {
     }, [updateArrows]);
 
     return (
-        <section className="py-24 bg-white overflow-hidden">
-            <div className="container mx-auto px-6 md:px-12">
+        <section className="py-16 sm:py-20 lg:py-24 bg-white overflow-hidden">
+            <div className="container mx-auto px-5 sm:px-6 md:px-12">
 
                 {/* Header */}
-                <div className="flex items-end justify-between mb-10">
+                <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
                     <div>
                         <span className="font-outfit text-xs font-semibold tracking-[0.25em] uppercase text-[#EB820F] mb-3 block">
                             Nuestras Redes
                         </span>
-                        <h2 className="font-cormorant text-4xl md:text-5xl font-bold text-[#2F4F3E] leading-tight">
+                        <h2 className="font-cormorant text-3xl sm:text-4xl md:text-5xl font-bold text-[#2F4F3E] leading-tight">
                             Síguenos en <span className="italic text-[#EB820F]">TikTok</span>
                         </h2>
                         <p className="font-jakarta text-base text-[#2F4F3E]/60 mt-3 max-w-md">
@@ -293,7 +293,7 @@ export default function SocialMedia() {
 
                     <div
                         ref={trackRef}
-                        className="flex gap-8 overflow-x-auto snap-x snap-mandatory pb-2"
+                        className="flex gap-5 sm:gap-8 overflow-x-auto snap-x snap-mandatory pb-2"
                         style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
                     >
                         {videos.map((v) => (
