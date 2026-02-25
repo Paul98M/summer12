@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, useCallback } from "react";
 import gsap from "gsap";
 import { ArrowRight, ArrowLeft } from "lucide-react";
+import Link from "next/link";
 
 const PROPERTIES = [
     {
@@ -12,7 +13,7 @@ const PROPERTIES = [
         location: "Gualaquiza",
         type: "200 m² (10×20) - Listo para construir",
         price: "$32,000",
-        url: "#proyecto-1"
+        url: "/propiedades/1"
     },
     {
         id: 2,
@@ -21,7 +22,7 @@ const PROPERTIES = [
         location: "Gualaquiza",
         type: "Casa • 200 m² • Excelente Ubicación",
         price: "$47,000",
-        url: "#proyecto-2"
+        url: "/propiedades/2"
     },
     {
         id: 3,
@@ -30,7 +31,7 @@ const PROPERTIES = [
         location: "Gualaquiza",
         type: "2210.50 m² • Cerca del aeropuerto",
         price: "$79,000",
-        url: "#proyecto-3"
+        url: "/propiedades/3"
     },
     {
         id: 4,
@@ -39,7 +40,7 @@ const PROPERTIES = [
         location: "Gualaquiza",
         type: "849 m² • Agua y Energía Eléctrica",
         price: "$60,000",
-        url: "#proyecto-4"
+        url: "/propiedades/4"
     }
 ];
 
@@ -233,13 +234,13 @@ export default function Hero() {
                     </h1>
 
                     <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row gap-4">
-                        <a
+                        <Link
                             href={currentProp.url}
                             className="inline-flex items-center justify-center gap-2 bg-[#EB820F] text-white px-8 py-3.5 rounded-full font-jakarta font-semibold text-sm hover:scale-105 hover:bg-[#c96c0b] transition-all duration-300 shadow-lg w-full sm:w-auto"
                         >
                             Ver Detalles
                             <ArrowRight className="w-4 h-4" />
-                        </a>
+                        </Link>
                     </div>
                 </div>
 

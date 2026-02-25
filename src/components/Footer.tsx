@@ -13,7 +13,7 @@ export default function Footer() {
                             <img src="/logo.png" alt="Summer Inversiones Logo" className="h-12 object-contain" />
                         </Link>
                         <p className="font-jakarta text-[#1A1A1A]/60 text-sm leading-relaxed mb-8">
-                            Inmobiliaria orgánica de alta gama. Seleccionamos el futuro y construimos el patrimonio vivo de tu familia.
+                            Summer es una startup que dinamiza las oportunidades inmobiliarias y vehiculares de una manera segura, inteligente y eficiente. El mundo está lleno de oportunidades, aprovéchalas.
                         </p>
                         <div className="flex gap-4">
                             <a href="#" className="w-10 h-10 rounded-full border border-[#2F4F3E]/10 flex items-center justify-center hover:bg-[#2F4F3E] hover:text-white transition-colors duration-300">
@@ -30,39 +30,36 @@ export default function Footer() {
 
                     {/* Links 1 */}
                     <div>
-                        <h4 className="font-outfit font-bold text-lg mb-6">Proyectos</h4>
+                        <h4 className="font-outfit font-bold text-lg mb-6">Vende con nosotros</h4>
                         <ul className="space-y-4 font-jakarta text-sm text-[#1A1A1A]/70">
-                            <li><Link href="#" className="hover:text-[#EB820F] transition-colors">Terrenos Premium</Link></li>
-                            <li><Link href="#" className="hover:text-[#EB820F] transition-colors">Casas Contemporáneas</Link></li>
-                            <li><Link href="#" className="hover:text-[#EB820F] transition-colors">Desarrollos Sustentables</Link></li>
-                            <li><Link href="#" className="hover:text-[#EB820F] transition-colors">Comercial</Link></li>
+                            <li><Link href="#" className="hover:text-[#EB820F] transition-colors">Acompañamiento completo en la venta de tu bien</Link></li>
+                            <li><Link href="#" className="hover:text-[#EB820F] transition-colors">Tasamiento de tu inmueble</Link></li>
+                            <li><Link href="#" className="hover:text-[#EB820F] transition-colors">Publicación de un bien</Link></li>
                         </ul>
                     </div>
 
                     {/* Links 2 */}
                     <div>
-                        <h4 className="font-outfit font-bold text-lg mb-6">Acerca de Summer</h4>
+                        <h4 className="font-outfit font-bold text-lg mb-6">Información</h4>
                         <ul className="space-y-4 font-jakarta text-sm text-[#1A1A1A]/70">
-                            <li><Link href="#" className="hover:text-[#EB820F] transition-colors">Nuestra Filosofía</Link></li>
-                            <li><Link href="#" className="hover:text-[#EB820F] transition-colors">Sustentabilidad</Link></li>
-                            <li><Link href="#" className="hover:text-[#EB820F] transition-colors">Blog & Noticias</Link></li>
-                            <li><Link href="#" className="hover:text-[#EB820F] transition-colors">Contacto Privado</Link></li>
+                            <li><Link href="#" className="hover:text-[#EB820F] transition-colors">Términos y condiciones</Link></li>
                         </ul>
                     </div>
 
                     {/* Contact */}
                     <div>
-                        <h4 className="font-outfit font-bold text-lg mb-6">Oficina Exclusiva</h4>
+                        <h4 className="font-outfit font-bold text-lg mb-6">Contactos</h4>
                         <address className="not-italic font-jakarta text-sm text-[#1A1A1A]/70 leading-relaxed mb-6">
-                            Av. Andrés García Lavín 342<br />
-                            Montecristo, 97133<br />
-                            Mérida, Yucatán
+                            Calle Cuenca & Gualaquiza<br />
                         </address>
-                        <a href="mailto:hola@summerinversiones.com" className="font-jakarta text-sm font-semibold hover:text-[#EB820F] transition-colors block mb-2">
-                            hola@summerinversiones.com
+                        <a href="tel:0980046405" className="font-jakarta text-sm font-semibold hover:text-[#EB820F] transition-colors block mb-2">
+                            0980046405 / 0986184242
                         </a>
-                        <a href="tel:+529991234567" className="font-jakarta text-sm font-semibold hover:text-[#EB820F] transition-colors block">
-                            +52 999 123 4567
+                        <a href="tel:072780025" className="font-jakarta text-sm font-semibold hover:text-[#EB820F] transition-colors block mb-4">
+                            072780025
+                        </a>
+                        <a href="mailto:summerinversionesinteligentes@gmail.com" className="font-jakarta text-sm font-semibold hover:text-[#EB820F] transition-colors block text-wrap break-all">
+                            summerinversionesinteligentes@gmail.com
                         </a>
                     </div>
 

@@ -7,66 +7,18 @@ import { MapPin, Heart, Maximize2 } from "lucide-react";
 
 const CATEGORIES = ["Todos", "Casas", "Terrenos"];
 
-const PROPERTIES = [
-    {
-        id: 1,
-        title: "Terreno Sector Las Orquídeas",
-        category: "Terrenos",
-        type: "En Venta",
-        location: "Gualaquiza, Morona Santiago",
-        price: "$32,000",
-        area: "200 m²",
-        features: "Servicios básicos • Zona residencial",
-        image: "/terreno200m.png",
-        badge: "Oportunidad",
-    },
-    {
-        id: 2,
-        title: "Casa Barrio Arturo Ávila",
-        category: "Casas",
-        type: "En Venta",
-        location: "Gualaquiza, Morona Santiago",
-        price: "$47,000",
-        area: "200 m²",
-        features: "Documentación en regla • Lista para habitar",
-        image: "/terreno1-2.jpg",
-        badge: null,
-    },
-    {
-        id: 3,
-        title: "Terreno Sector Sevilla",
-        category: "Terrenos",
-        type: "En Venta",
-        location: "Gualaquiza, Morona Santiago",
-        price: "$79,000",
-        area: "2,210 m²",
-        features: "Cerca del aeropuerto • Uso mixto",
-        image: "/terreno21000.jpg",
-        badge: "Exclusivo",
-    },
-    {
-        id: 4,
-        title: "Terreno Sector Sevilla – 849 m²",
-        category: "Terrenos",
-        type: "En Venta",
-        location: "Gualaquiza, Morona Santiago",
-        price: "$60,000",
-        area: "849 m²",
-        features: "Entorno natural • Zona tranquila",
-        image: "/terrenochocos.png",
-        badge: null,
-    },
-];
+import Link from "next/link";
+import { ALL_PROPERTIES } from "@/data/properties";
 
 export default function FeaturedProperties() {
     const container = useRef<HTMLDivElement>(null);
     const [activeCategory, setActiveCategory] = useState("Todos");
-    const [liked, setLiked] = useState<number[]>([]);
+    const [liked, setLiked] = useState<string[]>([]);
 
     const filteredProps =
         activeCategory === "Todos"
-            ? PROPERTIES
-            : PROPERTIES.filter((p) => p.category === activeCategory);
+            ? ALL_PROPERTIES.slice(0, 4)
+            : ALL_PROPERTIES.filter((p) => p.category === activeCategory).slice(0, 4);
 
     useEffect(() => {
         gsap.registerPlugin(ScrollTrigger);
@@ -87,7 +39,7 @@ export default function FeaturedProperties() {
         return () => ctx.revert();
     }, [activeCategory]);
 
-    const toggleLike = (e: React.MouseEvent, id: number) => {
+    const toggleLike = (e: React.MouseEvent, id: string) => {
         e.preventDefault();
         setLiked((prev) =>
             prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]
@@ -133,9 +85,9 @@ export default function FeaturedProperties() {
                 {/* Grid — 3 columns */}
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
                     {filteredProps.map((prop) => (
-                        <a
+                        <Link
                             key={prop.id}
-                            href="#"
+                            href={`/propiedades/${prop.id}`}
                             className="prop-card group block bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-500"
                         >
                             {/* ── Imagen ────────────────────────────── */}
@@ -215,20 +167,20 @@ export default function FeaturedProperties() {
                                     </p>
                                 </div>
                             </div>
-                        </a>
+                        </Link>
                     ))}
                 </div>
 
                 {/* Ver todas */}
                 <div className="mt-14 flex justify-center">
-                    <button className="flex items-center gap-3 px-8 py-3.5 rounded-full border-2 border-[#2F4F3E]/20 text-[#1A1A1A] font-outfit font-semibold text-sm hover:bg-[#2F4F3E] hover:text-white hover:border-[#2F4F3E] transition-all duration-300">
+                    <Link href="/propiedades" className="flex items-center gap-3 px-8 py-3.5 rounded-full border-2 border-[#2F4F3E]/20 text-[#1A1A1A] font-outfit font-semibold text-sm hover:bg-[#2F4F3E] hover:text-white hover:border-[#2F4F3E] transition-all duration-300">
                         Ver todas las propiedades
                         <span className="w-6 h-6 rounded-full bg-[#EB820F]/15 flex items-center justify-center">
                             <svg className="w-3 h-3 text-[#EB820F]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                                 <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
                             </svg>
                         </span>
-                    </button>
+                    </Link>
                 </div>
 
             </div>

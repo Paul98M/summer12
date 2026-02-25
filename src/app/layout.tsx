@@ -35,7 +35,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es">
+    <html lang="es" suppressHydrationWarning>
       <body
         className={`${plusJakarta.variable} ${outfit.variable} ${cormorant.variable} ${geistMono.variable} relative`}
         suppressHydrationWarning
